@@ -200,7 +200,7 @@ footer small{color:#b9c6bc;font-size:11px}
    <div class="lesson-row"><span class="lesson-no">11</span><a href="#lesson/visual-arts/10" data-lesson="visual-arts" data-index="10">Cubism & Abstraction</a><span class="arrow">↗</span></div>
    <div class="lesson-row"><span class="lesson-no">12</span><a href="#lesson/visual-arts/11" data-lesson="visual-arts" data-index="11">Creative Project</a><span class="arrow">↗</span></div>
   </article>
-  <article class="category"><div class="category-top"><h3>Theatre</h3><span class="category-icon">🎭</span></div><div class="lesson-row"><span class="lesson-no">01</span><a href="#lesson/theatre/0" data-lesson="theatre" data-index="0">Introduction to Theatre</a><span class="arrow">↗</span></div><div class="lesson-row"><span class="lesson-no">02</span><a href="#lesson/theatre/1" data-lesson="theatre" data-index="1">Voice & Expression</a><span class="arrow">↗</span></div><div class="lesson-row"><span class="lesson-no">03</span><a href="#lesson/theatre/2" data-lesson="theatre" data-index="2">Character & Movement</a><span class="arrow">↗</span></div><p class="small-note">More lessons coming soon.</p></article>
+  <article class="category"><div class="category-top"><h3>Theatre</h3><span class="category-icon">🎭</span></div><div class="lesson-row"><span class="lesson-no">01</span><a href="#lesson/theatre/0" data-lesson="theatre" data-index="0">Introduction to Theatre</a><span class="arrow">↗</span></div><div class="lesson-row"><span class="lesson-no">02</span><a href="#lesson/theatre/1" data-lesson="theatre" data-index="1">Voice & Expression</a><span class="arrow">↗</span></div><div class="lesson-row"><span class="lesson-no">03</span><a href="#lesson/theatre/2" data-lesson="theatre" data-index="2">Walking the Grid: Exploring Movement and Spatial Awareness</a><span class="arrow">↗</span></div><div class="lesson-row"><span class="lesson-no">04</span><a href="#lesson/theatre/3" data-lesson="theatre" data-index="3">Character</a><span class="arrow">↗</span></div><p class="small-note">More lessons coming soon.</p></article>
   <article class="category"><div class="category-top"><h3>Creative Writing</h3><span class="category-icon">✍️</span></div><div class="lesson-row"><span class="lesson-no">01</span><a href="#lesson/creative-writing/0" data-lesson="creative-writing" data-index="0">Character, Plot, and Setting</a><span class="arrow">↗</span></div><div class="lesson-row"><span class="lesson-no">02</span><a href="#lesson/creative-writing/1" data-lesson="creative-writing" data-index="1">Imagery & Description</a><span class="arrow">↗</span></div><div class="lesson-row"><span class="lesson-no">03</span><a href="#lesson/creative-writing/2" data-lesson="creative-writing" data-index="2">Poetry & Experimentation</a><span class="arrow">↗</span></div><p class="small-note">More lessons coming soon.</p></article>
   <article class="category"><div class="category-top"><h3>Dance</h3><span class="category-icon">💃</span></div><div class="lesson-row"><span class="lesson-no">01</span><a href="#lesson/dance/0" data-lesson="dance" data-index="0">Movement & Space</a><span class="arrow">↗</span></div><div class="lesson-row"><span class="lesson-no">02</span><a href="#lesson/dance/1" data-lesson="dance" data-index="1">Rhythm & Coordination</a><span class="arrow">↗</span></div><div class="lesson-row"><span class="lesson-no">03</span><a href="#lesson/dance/2" data-lesson="dance" data-index="2">Creative Movement</a><span class="arrow">↗</span></div><p class="small-note">More lessons coming soon.</p></article>
  </div>
@@ -245,7 +245,7 @@ footer small{color:#b9c6bc;font-size:11px}
   <form id="commentForm">
    <div class="form-grid">
     <div class="field"><label for="commentName">Name or nickname</label><input id="commentName" maxlength="40" required placeholder="How should we call you?"></div>
-    <div class="field"><label for="commentLesson">Lesson</label><select id="commentLesson"><option>General discussion</option><option>Lines, Dots & Shapes</option><option>Light & Shadow</option><option>Color Theory</option><option>Perspective</option><option>Other lesson</option></select></div>
+    <div class="field"><label for="commentLesson">Lesson</label><select id="commentLesson"><option>General discussion</option><option>Lines, Dots & Shapes</option><option>Light & Shadow</option><option>Color Theory</option><option>Perspective</option><option>Walking the Grid: Exploring Movement and Spatial Awareness</option><option>Character</option><option>Other lesson</option></select></div>
     <div class="field full"><label for="commentText">Your comment</label><textarea id="commentText" maxlength="1000" required placeholder="What did you discover? What would you like to ask?"></textarea></div>
    </div>
    <button class="button" type="submit">POST COMMENT ↗</button>
@@ -318,7 +318,8 @@ const lessonData = {
  "theatre":[
   ["Introduction to Theatre","Explore theatre as a collaborative art form built through performance and storytelling.","Recognize the roles of performers, directors, designers, and audiences.","Create a short scene inspired by an everyday moment."],
   ["Voice & Expression","Explore how voice, tone, pace, and expression communicate meaning.","Experiment with vocal choices and expressive delivery.","Perform the same short line in different moods."],
-  ["Character & Movement","Discover how physical choices help communicate character and intention.","Explore posture, gesture, movement, and character motivation.","Create a short character study using movement and gesture."]
+  ["Walking the Grid: Exploring Movement and Spatial Awareness","Explore how actors use movement and spatial awareness through the Walking the Grid exercise.","Practice controlled movement, changes in direction and pace, and awareness of the surrounding space.","Imagine a grid in a clear space. Walk along its pathways, changing direction and pace while staying aware of your surroundings."],
+  ["Character","Discover how actors develop and portray believable characters.","Explore character personality, motivation, and physical and vocal choices.","Invent a character and perform a short scene that communicates their personality and motivation."]
  ],
  "creative-writing":[
   ["Character, Plot, and Setting","Learn how characters, plot, and setting work together to build a story.","Identify the main character, the sequence of events, and where and when a story takes place.","Invent a character, choose a setting, and outline a beginning, middle, and end for a short story."],
@@ -335,7 +336,7 @@ const categoryNames={"visual-arts":"Visual Arts","theatre":"Theatre","creative-w
 // Add a YouTube URL to the matching lesson entry. Use a full watch URL, e.g. https://www.youtube.com/watch?v=VIDEO_ID
 const videoLinks = {
   "visual-arts": ["https://www.youtube.com/watch?v=lEqZB35LZTI","https://youtu.be/j1rZxnGt9qY","https://youtu.be/xbs9YqP-vN8","","","","","","","","",""],
-  "theatre": ["","",""],
+  "theatre": ["","","https://youtu.be/lb_yu7VGSL8",""],
   "creative-writing": ["https://youtu.be/uNf70-evVn0","",""],
   "dance": ["","",""]
 };
